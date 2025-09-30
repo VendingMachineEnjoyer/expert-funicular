@@ -1,0 +1,57 @@
+body {
+  color: #f8f9fa;
+}
+
+#lista .list-group-item {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#lista .list-group-item:hover {
+  background-color: #343a40;
+}
+
+.fa-star,
+.fa-star-o {
+  font-size: 1.2rem;
+  margin-right: 2px;
+}
+
+.fa-star.checked,
+.text-warning {
+  color: gold;
+}
+
+.fa-star-o {
+  color: #6c757d;
+}
+
+.offcanvas {
+  border-bottom: 2px solid #444;
+}
+
+.offcanvas-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  background-color: #212529;
+  color: #adb5bd;
+}
+
+.offcanvas.offcanvas-top {
+  background-color: #212529;
+  color: #f8f9fa;
+}
